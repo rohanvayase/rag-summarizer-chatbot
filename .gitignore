@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -205,3 +206,49 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+=======
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+
+# Virtual environment
+.venv/
+
+# ------------------------
+# macOS
+# ------------------------
+.DS_Store
+
+# ------------------------
+# VS Code
+# ------------------------
+.vscode/
+
+# ------------------------
+# Environment files
+# ------------------------
+.env
+
+# ------------------------
+# Data directories (ignore contents, keep folder)
+# ------------------------
+data/sample/**
+data/processed/**
+!data/.gitkeep
+!data/sample/.gitkeep
+!data/processed/.gitkeep
+
+# ------------------------
+# Streamlit cache
+# ------------------------
+.streamlit/
+
+# ------------------------
+# Jupyter notebooks
+# ------------------------
+.ipynb_checkpoints/
+>>>>>>> 29cf67b (Initial commit: RAG Summarizer & Doc Chat)
